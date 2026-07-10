@@ -1,0 +1,118 @@
+
+    .profile-container {
+        width: 80%;
+        margin: 50px auto;
+        padding: 20px;
+        background-color: #f9f9f9;
+        border-radius: 5px;
+        box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+    
+    .profile-container h1 {
+        text-align: center;
+        margin-bottom: 30px;
+        color: #333;
+    }
+    
+    .profile-info {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        margin-bottom: 20px;
+    }
+    
+    .profile-item {
+        display: flex;
+        align-items: center;
+    }
+    
+    .profile-item label {
+        font-weight: bold;
+        width: 150px;
+        margin-right: 10px;
+        color: #555;
+    }
+    
+    .profile-item span {
+        color: #777;
+    }
+
+
+.profile-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.profile-form .profile-item {
+    display: flex;
+    flex-direction: column; 
+    align-items: flex-start; 
+}
+
+.profile-form label {
+    font-weight: bold;
+    margin-bottom: 5px; 
+    color: #555;
+    display: block; 
+}
+
+.profile-form input[type="password"], .profile-form input[type="text"], .profile-form input[type="email"], .profile-form input[type="date"] {
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%; 
+    max-width: 300px; 
+    box-sizing: border-box; 
+}
+
+
+button[type="submit"] {
+    background-color: #4c4c4c;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    width: fit-content; 
+}
+
+button[type="submit"]:hover {
+    background-color: #717171;
+}
+
+
+.error-message {
+    color: #4c4c4c;
+    padding: 10px;
+}
+
+.success-message {
+    background-color: #d4edda;
+    color: #4c4c4c;
+    padding: 10px;
+    border: 1px solid #c3e6cb;
+    margin-bottom: 10px;
+}
+
+.change-password {
+    padding-left: 100px;
+}
+
+    
+    @media (max-width: 768px) {
+        .profile-container {
+            width: 80%;
+        }
+    
+        .profile-item {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+    
+        .profile-item label {
+            width: 100%;
+            margin-bottom: 5px;
+        }
+    }

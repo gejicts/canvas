@@ -1,0 +1,157 @@
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+
+header, footer {
+    background-color: #333;
+    color: #fff;
+    text-align: center;
+}
+
+
+nav ul {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+nav li {
+    margin: 0 1em;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    display: block; 
+    padding: 0.5em; 
+}
+
+
+main {
+    padding: 20px;
+    overflow: hidden; 
+}
+
+
+#products img {
+    vertical-align: middle;
+    max-width: 100%; 
+    height: auto;
+}
+
+#products button {
+    background-color: #626262;
+    border: none;
+    color: white;
+    padding: 5px 10px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 14px;
+    margin: 2px;
+    cursor: pointer;
+}
+
+#products button:hover {
+    opacity: 0.8;
+}
+
+.products {
+    padding: 0 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    overflow-x: auto;
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #f2f2f2;
+}
+
+.new-data, .search-data {
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    margin: 20px;
+}
+
+.new-data h1 {
+    margin-bottom: 20px;
+}
+
+.new-data label {
+    margin-bottom: 5px;
+    color: #3f3e3e;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="date"],
+select { 
+    width: 100%; 
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+}
+
+input[type="submit"], button[type="submit"] {
+    background-color: #5d5d5d;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+input[type="submit"], button[type="submit"]:hover {
+    background-color: #3b3b3b;
+}
+
+
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column; 
+        text-align: center;
+    }
+
+    nav li {
+        margin: 0.5em 0; 
+    }
+
+    .products {
+        padding: 0 10px; 
+    }
+
+
+    table {
+        display: block;
+        overflow-x: auto;
+        white-space: nowrap; 
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 1.8em; 
+    }
+}
